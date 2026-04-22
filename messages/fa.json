@@ -1,0 +1,276 @@
+{
+  "Home": {
+    "title": "بورسیه مناسب خود را پیدا کنید",
+    "subtitle": "هزاران بورسیه از سراسر جهان را کشف کنید",
+    "search_placeholder": "جستجوی بورسیه...",
+    "featured": "بورسیه‌های ویژه",
+    "how_it_works": "نحوه کارکرد",
+    "testimonials": "نظرات دانشجویان ما",
+    "browse_categories": "مرور بر اساس دسته‌بندی",
+    "categories_subtitle": "بورسیه‌های متناسب با رشته تحصیلی خود را پیدا کنید"
+  },
+
+  "Scholarships": {
+    "all": "همه بورسیه‌ها",
+    "apply_now": "همین حالا درخواست دهید",
+    "deadline": "مهلت مقرر",
+    "funding": "مبلغ بودجه",
+    "requirements": "الزامات",
+    "eligibility": "معیارهای صلاحیت",
+    "benefits": "مزایا",
+    "documents": "اسناد مورد نیاز",
+    "no_scholarships": "هیچ بورسیه‌ای با معیارهای شما یافت نشد.",
+    "found": "یافت شد",
+    "opportunities": "فرصت",
+    "view_details": "مشاهده جزئیات",
+    "expired": "منقضی شده",
+    "featured": "ویژه",
+    "by": "توسط",
+    "no_deadline": "بدون مهلت مقرر",
+    "global": "جهانی",
+    "partial": "جزئی",
+    "fully_funded": "کاملاً تأمین شده",
+    "tuition_only": "فقط شهریه",
+    "stipend_only": "فقط کمک هزینه",
+
+    "search_placeholder": "جستجوی بورسیه...",
+    "filters_title": "فیلتر بورسیه‌ها",
+    "clear_filters": "حذف فیلترها",
+    "results": "نتایج",
+    "no_results": "هیچ نتیجه‌ای یافت نشد",
+    "loading": "در حال بارگذاری...",
+    "try_again": "دوباره تلاش کنید"
+  },
+
+  "Filters": {
+    "country": "کشور",
+    "level": "مقطع تحصیلی",
+    "funding_type": "نوع بودجه",
+    "reset": "بازنشانی فیلترها",
+    "apply": "اعمال فیلترها",
+    "filter": "فیلترها",
+    "all_countries": "همه کشورها",
+    "all_levels": "همه مقاطع",
+    "all_types": "همه انواع",
+    "bachelor": "کارشناسی",
+    "master": "کارشناسی ارشد",
+    "phd": "دکتری",
+    "postdoc": "پسادکتری"
+  },
+
+  "Admin": {
+    "dashboard": "داشبورد",
+    "total_scholarships": "کل بورسیه‌ها",
+    "total_users": "کل کاربران",
+    "total_providers": "کل ارائه‌دهندگان",
+    "total_applications": "کل درخواست‌ها",
+    "welcome": "خوش آمدید، ادمین!",
+    "welcome_desc": "در اینجا اتفاقاتی که امروز در پلتفرم بورسیه شما رخ می‌دهد را مشاهده می‌کنید.",
+    "active": "فعال",
+    "expired": "منقضی شده",
+    "recent": "بورسیه‌های اخیر",
+    "quick_actions": "اقدامات سریع",
+    "add_scholarship": "افزودن بورسیه جدید",
+    "add_provider": "افزودن ارائه‌دهنده جدید",
+    "view_analytics": "مشاهده گزارش تحلیلی",
+    "activity_summary": "خلاصه فعالیت",
+    "total_growth": "رشد کل",
+    "vs_last_month": "نسبت به ماه گذشته"
+  },
+
+  "Navbar": {
+    "home": "خانه",
+    "scholarships": "بورسیه‌ها",
+    "how_it_works": "نحوه کارکرد",
+    "universities": "دانشگاه‌ها",
+    "resources": "منابع",
+    "contact": "تماس",
+    "login": "ورود",
+    "dashboard": "داشبورد",
+    "logout": "خروج",
+    "search": "جستجوی بورسیه...",
+    "events": "رویدادها"
+  },
+
+  "Footer": {
+    "quick_links": "لینک‌های سریع",
+    "resources": "منابع",
+    "legal": "قانونی",
+    "about_us": "درباره ما",
+    "scholarships": "بورسیه‌ها",
+    "how_it_works": "نحوه کارکرد",
+    "contact": "تماس با ما",
+    "study_guide": "راهنمای تحصیل در خارج",
+    "application_tips": "نکات درخواست",
+    "faq": "سوالات متداول",
+    "blog": "وبلاگ",
+    "privacy": "سیاست حفظ حریم خصوصی",
+    "terms": "شرایط خدمات",
+    "cookies": "سیاست کوکی",
+    "all_rights": "کلیه حقوق محفوظ است",
+    "contact_email": "info@bursiya.com",
+    "contact_phone": "۱ (۵۵۵) ۱۲۳-۴۵۶۷ +",
+    "contact_address": "دفتر مرکزی جهانی، نیویورک"
+  },
+
+  "ScholarshipDetail": {
+    "key_information": "اطلاعات کلیدی",
+    "application_deadline": "مهلت درخواست",
+    "country": "کشور",
+    "funding_amount": "مبلغ بودجه",
+    "funding_type": "نوع بودجه",
+    "description": "توضیحات",
+    "eligibility_criteria": "معیارهای صلاحیت",
+    "benefits": "مزایا",
+    "required_documents": "اسناد مورد نیاز",
+    "about_provider": "درباره ارائه‌دهنده",
+    "visit_website": "بازدید از وب‌سایت",
+    "apply_now": "همین حالا درخواست دهید",
+    "back_to_scholarships": "بازگشت به بورسیه‌ها",
+    "share": "اشتراک‌گذاری",
+    "save": "ذخیره",
+    "by": "توسط"
+  },
+
+  "UniversitiesPage": {
+    "title": "دانشگاه‌ها",
+    "description": "دانشگاه‌ها و نهادهای مرتبط با Bursiya را بررسی کنید.",
+    "visitWebsite": "مشاهده وب‌سایت",
+    "empty": "هیچ دانشگاهی یافت نشد.",
+    "search_placeholder": "جستجوی دانشگاه...",
+    "no_results": "هیچ دانشگاهی مطابق جستجو یافت نشد"
+  },
+
+  "ContactPage": {
+    "title": "تماس",
+    "description": "پرسش یا پیام خود را برای Bursiya ارسال کنید.",
+    "form": {
+      "name": "نام",
+      "email": "ایمیل",
+      "subject": "موضوع",
+      "message": "پیام",
+      "submit": "ارسال پیام",
+      "sending": "در حال ارسال...",
+      "success": "پیام شما با موفقیت ارسال شد.",
+      "error": "مشکلی پیش آمد. لطفاً دوباره تلاش کنید."
+    }
+  },
+
+  "EventsPage": {
+    "title": "رویدادها",
+    "description": "در رویدادهای زنده و نشست‌های معلوماتی بورسیه Bursiya شرکت کنید.",
+    "live": "زنده",
+    "featured": "ویژه",
+    "viewDetails": "دیدن جزئیات",
+    "empty": "فعلاً هیچ رویدادی موجود نیست.",
+    "search_placeholder": "جستجوی رویداد..."
+  },
+
+  "EventDetailsPage": {
+    "live": "زنده",
+    "featured": "ویژه",
+    "startsAt": "شروع",
+    "endsAt": "پایان",
+    "location": "موقعیت",
+    "joinEvent": "اشتراک در رویداد",
+    "backToEvents": "بازگشت به رویدادها"
+  },
+
+  "Common": {
+    "loading": "در حال بارگذاری...",
+    "error": "مشکلی پیش آمد",
+    "retry": "تلاش مجدد",
+    "no_data": "داده‌ای موجود نیست",
+    "search": "جستجو",
+    "view_all": "مشاهده همه",
+    "back": "بازگشت"
+  },
+  "AdminSidebar": {
+  "dashboard": "داشبورد",
+  "scholarships": "بورسیه‌ها",
+  "providers": "ارائه‌دهندگان",
+  "universities": "دانشگاه‌ها",
+  "events": "رویدادها",
+  "organizations": "سازمان‌ها",
+  "taxonomy": "دسته‌بندی‌ها",
+  "translations": "ترجمه‌ها",
+  "users": "کاربران",
+  "roles": "نقش‌ها",
+  "searchSeo": "جستجو و سئو",
+  "auditLogs": "گزارشات سیستم",
+  "settings": "تنظیمات",
+  "logout": "خروج",
+  "groups": {
+    "overview": "نمای کلی",
+    "scholarships": "بورسیه‌ها",
+    "users": "کاربران",
+    "system": "سیستم",
+    "contactSubmissions": "تماس‌ها"
+  },
+  "ResourcesPage": {
+  "title": "منابع",
+  "description": "راهنماها، اسناد و مقالات مفید Bursiya را بررسی کنید.",
+  "searchPlaceholder": "جستجوی منابع...",
+  "searchButton": "جستجو",
+  "category": "دسته‌بندی",
+  "results": "نتیجه",
+  "empty": "هیچ منبعی یافت نشد.",
+  "featured": "ویژه",
+  "viewDetails": "مشاهده جزئیات",
+  "visitLink": "باز کردن لینک",
+  "downloadFile": "دانلود فایل",
+  "backToResources": "بازگشت به منابع"
+},
+"AdminSidebar": {
+  "resources": "منابع"
+},
+"ContactPage": {
+  "title": "تماس",
+  "description": "پرسش یا معلومات دانشجویی خود را برای Bursiya ارسال کنید.",
+  "form": {
+    "full_name": "نام کامل",
+    "email": "ایمیل",
+    "phone": "شماره تماس",
+    "whatsapp": "واتساپ",
+    "country": "کشور",
+    "city": "شهر",
+    "study_level": "سطح تحصیلی",
+    "select_study_level": "سطح تحصیلی را انتخاب کنید",
+    "school_name": "نام مکتب / مؤسسه",
+    "school_name_placeholder": "نام مکتب یا مؤسسه را وارد کنید",
+    "field_of_study": "رشته تحصیلی",
+    "purpose": "هدف",
+    "select_purpose": "هدف را انتخاب کنید",
+    "message": "پیام",
+    "submit": "ارسال فورم",
+    "sending": "در حال ارسال...",
+    "success": "فورم شما با موفقیت ارسال شد. لطفاً ایمیل خود را برای تأیید بررسی کنید.",
+    "error": "مشکلی پیش آمد. لطفاً دوباره تلاش کنید."
+  },
+  "levels": {
+    "school_student": "دانش‌آموز مکتب",
+    "grade_7": "صنف ۷",
+    "grade_8": "صنف ۸",
+    "grade_9": "صنف ۹",
+    "grade_10": "صنف ۱۰",
+    "grade_11": "صنف ۱۱",
+    "grade_12": "صنف ۱۲",
+    "high_school_graduate": "فارغ صنف دوازدهم",
+    "diploma": "دیپلوم",
+    "bachelor": "لیسانس",
+    "master": "ماستری",
+    "phd": "دکترا",
+    "other": "سایر"
+  },
+  "purposes": {
+    "general_inquiry": "پرسش عمومی",
+    "scholarship_guidance": "راهنمایی بورسیه",
+    "application_support": "کمک در درخواست",
+    "school_support": "حمایت آموزشی",
+    "university_admission": "پذیرش دانشگاه",
+    "partnership": "همکاری",
+    "other": "سایر"
+  }
+}
+}
+}

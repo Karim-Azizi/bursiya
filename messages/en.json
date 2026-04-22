@@ -1,0 +1,264 @@
+{
+  "Home": {
+    "title": "Find Your Perfect Scholarship",
+    "subtitle": "Discover thousands of scholarships from around the world",
+    "search_placeholder": "Search scholarships...",
+    "featured": "Featured Scholarships",
+    "how_it_works": "How It Works",
+    "testimonials": "What Our Students Say",
+    "browse_categories": "Browse by Category",
+    "categories_subtitle": "Find scholarships tailored to your field of study"
+  },
+
+  "Scholarships": {
+    "all": "All Scholarships",
+    "apply_now": "Apply Now",
+    "deadline": "Deadline",
+    "funding": "Funding Amount",
+    "requirements": "Requirements",
+    "eligibility": "Eligibility Criteria",
+    "benefits": "Benefits",
+    "documents": "Required Documents",
+    "no_scholarships": "No scholarships found matching your criteria.",
+    "found": "Found",
+    "opportunities": "opportunities",
+    "view_details": "View Details",
+    "expired": "Expired",
+    "featured": "Featured",
+    "by": "by",
+    "no_deadline": "No deadline",
+    "global": "Global",
+    "partial": "Partial",
+    "fully_funded": "Fully Funded",
+    "tuition_only": "Tuition Only",
+    "stipend_only": "Stipend Only",
+    "search_placeholder": "Search scholarships...",
+    "filters_title": "Filter Scholarships",
+    "clear_filters": "Clear Filters",
+    "results": "Results",
+    "no_results": "No scholarships found",
+    "loading": "Loading scholarships...",
+    "try_again": "Try again"
+  },
+
+  "Filters": {
+    "country": "Country",
+    "level": "Level of Study",
+    "funding_type": "Funding Type",
+    "reset": "Reset Filters",
+    "apply": "Apply Filters",
+    "filter": "Filters",
+    "all_countries": "All Countries",
+    "all_levels": "All Levels",
+    "all_types": "All Types",
+    "bachelor": "Bachelor",
+    "master": "Master",
+    "phd": "PhD",
+    "postdoc": "Postdoc"
+  },
+
+  "Admin": {
+    "dashboard": "Dashboard",
+    "total_scholarships": "Total Scholarships",
+    "total_users": "Total Users",
+    "total_providers": "Total Providers",
+    "total_applications": "Total Applications",
+    "welcome": "Welcome back, Admin!",
+    "welcome_desc": "Here's what's happening with your scholarship platform today.",
+    "active": "Active",
+    "expired": "Expired",
+    "recent": "Recent Scholarships",
+    "quick_actions": "Quick Actions",
+    "add_scholarship": "Add New Scholarship",
+    "add_provider": "Add New Provider",
+    "view_analytics": "View Analytics Report",
+    "activity_summary": "Activity Summary",
+    "total_growth": "Total Growth",
+    "vs_last_month": "vs last month"
+  },
+
+  "Navbar": {
+    "home": "Home",
+    "scholarships": "Scholarships",
+    "how_it_works": "How It Works",
+    "universities": "Universities",
+    "resources": "Resources",
+    "contact": "Contact",
+    "login": "Login",
+    "dashboard": "Dashboard",
+    "logout": "Logout",
+    "search": "Search scholarships...",
+    "events": "Events"
+  },
+
+  "Footer": {
+    "quick_links": "Quick Links",
+    "resources": "Resources",
+    "legal": "Legal",
+    "about_us": "About Us",
+    "scholarships": "Scholarships",
+    "how_it_works": "How It Works",
+    "contact": "Contact",
+    "study_guide": "Study Abroad Guide",
+    "application_tips": "Application Tips",
+    "faq": "FAQ",
+    "blog": "Blog",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "all_rights": "All rights reserved",
+    "contact_email": "info@bursiya.com",
+    "contact_phone": "+1 (555) 123-4567",
+    "contact_address": "Global Headquarters, New York"
+  },
+
+  "ScholarshipDetail": {
+    "key_information": "Key Information",
+    "application_deadline": "Application Deadline",
+    "country": "Country",
+    "funding_amount": "Funding Amount",
+    "funding_type": "Funding Type",
+    "description": "Description",
+    "eligibility_criteria": "Eligibility Criteria",
+    "benefits": "Benefits",
+    "required_documents": "Required Documents",
+    "about_provider": "About the Provider",
+    "visit_website": "Visit Website",
+    "apply_now": "Apply Now",
+    "back_to_scholarships": "Back to Scholarships",
+    "share": "Share",
+    "save": "Save",
+    "by": "by"
+  },
+
+  "UniversitiesPage": {
+    "title": "Universities",
+    "description": "Explore universities and providers connected with Bursiya.",
+    "visitWebsite": "Visit website",
+    "empty": "No universities found.",
+    "search_placeholder": "Search universities...",
+    "no_results": "No universities match your search"
+  },
+
+  "ResourcesPage": {
+    "title": "Resources",
+    "description": "Explore helpful Bursiya guides, documents, and articles.",
+    "searchPlaceholder": "Search resources...",
+    "searchButton": "Search",
+    "category": "Category",
+    "results": "results",
+    "empty": "No resources found.",
+    "featured": "Featured",
+    "viewDetails": "View details",
+    "visitLink": "Open link",
+    "downloadFile": "Download file",
+    "backToResources": "Back to resources"
+  },
+
+  "ContactPage": {
+    "title": "Contact",
+    "description": "Send your question or student information to Bursiya.",
+    "form": {
+      "full_name": "Full name",
+      "email": "Email",
+      "phone": "Phone number",
+      "whatsapp": "WhatsApp",
+      "country": "Country",
+      "city": "City",
+      "study_level": "Study level",
+      "select_study_level": "Select study level",
+      "school_name": "School / Institution name",
+      "school_name_placeholder": "Enter school or institution name",
+      "field_of_study": "Field of study",
+      "purpose": "Purpose",
+      "select_purpose": "Select purpose",
+      "message": "Message",
+      "submit": "Send form",
+      "sending": "Sending...",
+      "success": "Your form has been submitted successfully. Please check your email for confirmation.",
+      "error": "Something went wrong. Please try again."
+    },
+    "levels": {
+      "school_student": "School student",
+      "grade_7": "Grade 7",
+      "grade_8": "Grade 8",
+      "grade_9": "Grade 9",
+      "grade_10": "Grade 10",
+      "grade_11": "Grade 11",
+      "grade_12": "Grade 12",
+      "high_school_graduate": "High school graduate",
+      "diploma": "Diploma",
+      "bachelor": "Bachelor",
+      "master": "Master",
+      "phd": "PhD",
+      "other": "Other"
+    },
+    "purposes": {
+      "general_inquiry": "General inquiry",
+      "scholarship_guidance": "Scholarship guidance",
+      "application_support": "Application support",
+      "school_support": "School support",
+      "university_admission": "University admission",
+      "partnership": "Partnership",
+      "other": "Other"
+    }
+  },
+
+  "EventsPage": {
+    "title": "Events",
+    "description": "Join live events and scholarship information sessions from Bursiya.",
+    "live": "Live",
+    "featured": "Featured",
+    "viewDetails": "View details",
+    "empty": "No events available right now.",
+    "search_placeholder": "Search events..."
+  },
+
+  "EventDetailsPage": {
+    "live": "Live",
+    "featured": "Featured",
+    "startsAt": "Starts",
+    "endsAt": "Ends",
+    "location": "Location",
+    "joinEvent": "Join event",
+    "backToEvents": "Back to events"
+  },
+
+  "Common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "no_data": "No data available",
+    "search": "Search",
+    "view_all": "View all",
+    "back": "Back"
+  },
+
+  "AdminSidebar": {
+    "dashboard": "Dashboard",
+    "scholarships": "Scholarships",
+    "providers": "Providers",
+    "universities": "Universities",
+    "resources": "Resources",
+    "events": "Events",
+    "organizations": "Organizations",
+    "taxonomy": "Taxonomy",
+    "translations": "Translations",
+    "users": "Users",
+    "roles": "Roles",
+    "searchSeo": "Search & SEO",
+    "auditLogs": "Audit Logs",
+    "settings": "Settings",
+    "logout": "Logout",
+
+    "contactSubmissions": "Contact Submissions",
+
+    "groups": {
+      "overview": "Overview",
+      "scholarships": "Scholarships",
+      "users": "Users",
+      "system": "System",
+      "resources": "Resources"
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "Home": {
+    "title": "خپل مناسب بورس ومومئ",
+    "subtitle": "د نړۍ له ګوټ ګوټ څخه زرګونه بورسونه ومومئ",
+    "search_placeholder": "بورس ولټوئ...",
+    "featured": "ځانګړي بورسونه",
+    "how_it_works": "دا څنګه کار کوي",
+    "testimonials": "زموږ زده کوونکي څه وايي",
+    "browse_categories": "د کټګورۍ له مخې لټون",
+    "categories_subtitle": "د خپلې مطالعې ساحې مطابق بورسونه ومومئ"
+  },
+
+  "Scholarships": {
+    "all": "ټول بورسونه",
+    "apply_now": "اوس غوښتنه وکړئ",
+    "deadline": "وروستۍ نېټه",
+    "funding": "د تمویل اندازه",
+    "requirements": "اړتیاوې",
+    "eligibility": "د وړتیا معیارونه",
+    "benefits": "ګټې",
+    "documents": "اړین اسناد",
+    "no_scholarships": "ستاسو له معیارونو سره سم هیڅ بورس ونه موندل شو.",
+    "found": "وموندل شول",
+    "opportunities": "فرصتونه",
+    "view_details": "تفصیلات وګورئ",
+    "expired": "پای ته رسېدلی",
+    "featured": "ځانګړی",
+    "by": "لخوا",
+    "no_deadline": "وروستۍ نېټه نشته",
+    "global": "نړیوال",
+    "partial": "جزئي",
+    "fully_funded": "بشپړ تمویل شوی",
+    "tuition_only": "یوازې فیس",
+    "stipend_only": "یوازې معاش",
+
+    "search_placeholder": "بورس ولټوئ...",
+    "filters_title": "بورسونه فلټر کړئ",
+    "clear_filters": "فلټرونه پاک کړئ",
+    "results": "پایلې",
+    "no_results": "هیڅ نتیجه ونه موندل شوه",
+    "loading": "بار کېږي...",
+    "try_again": "بیا هڅه وکړئ"
+  },
+
+  "Filters": {
+    "country": "هېواد",
+    "level": "د مطالعې کچه",
+    "funding_type": "د تمویل ډول",
+    "reset": "فلټرونه بیا تنظیم کړئ",
+    "apply": "فلټرونه پلي کړئ",
+    "filter": "فلټرونه",
+    "all_countries": "ټول هېوادونه",
+    "all_levels": "ټولې کچې",
+    "all_types": "ټول ډولونه",
+    "bachelor": "لیسانس",
+    "master": "ماستر",
+    "phd": "دوکتورا",
+    "postdoc": "له دوکتورا وروسته"
+  },
+
+  "Admin": {
+    "dashboard": "ډشبورډ",
+    "total_scholarships": "ټول بورسونه",
+    "total_users": "ټول کارونکي",
+    "total_providers": "ټول برابرونکي",
+    "total_applications": "ټول غوښتنلیکونه",
+    "welcome": "ښه راغلاست، مدیر!",
+    "welcome_desc": "دلته هغه څه دي چې نن ستاسو په پلاتفورم کې روان دي.",
+    "active": "فعال",
+    "expired": "پای ته رسېدلی",
+    "recent": "وروستي بورسونه",
+    "quick_actions": "چټک عملونه",
+    "add_scholarship": "نوی بورس اضافه کړئ",
+    "add_provider": "نوی برابرونکی اضافه کړئ",
+    "view_analytics": "تحلیلي راپور وګورئ",
+    "activity_summary": "د فعالیت لنډیز",
+    "total_growth": "ټوله وده",
+    "vs_last_month": "د تېرې میاشتې په پرتله"
+  },
+
+  "Navbar": {
+    "home": "کور",
+    "scholarships": "بورسونه",
+    "how_it_works": "دا څنګه کار کوي",
+    "universities": "پوهنتونونه",
+    "resources": "سرچینې",
+    "contact": "اړیکه",
+    "login": "ننوتل",
+    "dashboard": "ډشبورډ",
+    "logout": "وتل",
+    "search": "بورس ولټوئ...",
+    "events": "پیښې"
+  },
+
+  "Footer": {
+    "quick_links": "چټک لینکونه",
+    "resources": "سرچینې",
+    "legal": "قانوني",
+    "about_us": "زموږ په اړه",
+    "scholarships": "بورسونه",
+    "how_it_works": "دا څنګه کار کوي",
+    "contact": "اړیکه",
+    "study_guide": "د بهر زده کړې لارښود",
+    "application_tips": "د غوښتنلیک لارښوونې",
+    "faq": "پوښتنې او ځوابونه",
+    "blog": "بلاګ",
+    "privacy": "د محرمیت پالیسي",
+    "terms": "د خدمت شرایط",
+    "cookies": "د کوکي پالیسي",
+    "all_rights": "ټول حقونه خوندي دي",
+    "contact_email": "info@bursiya.com",
+    "contact_phone": "۱ (۵۵۵) ۱۲۳-۴۵۶۷ +",
+    "contact_address": "نړیوال مرکز، نیویارک"
+  },
+
+  "ScholarshipDetail": {
+    "key_information": "مهم معلومات",
+    "application_deadline": "د غوښتنلیک وروستۍ نېټه",
+    "country": "هېواد",
+    "funding_amount": "د تمویل اندازه",
+    "funding_type": "د تمویل ډول",
+    "description": "تشریح",
+    "eligibility_criteria": "د وړتیا معیارونه",
+    "benefits": "ګټې",
+    "required_documents": "اړین اسناد",
+    "about_provider": "د برابرونکي په اړه",
+    "visit_website": "ویب پاڼه وګورئ",
+    "apply_now": "اوس غوښتنه وکړئ",
+    "back_to_scholarships": "بېرته بورسونو ته",
+    "share": "شریکول",
+    "save": "خوندي کول",
+    "by": "لخوا"
+  },
+
+  "UniversitiesPage": {
+    "title": "پوهنتونونه",
+    "description": "هغه پوهنتونونه او ادارې وګورئ چې له Bursiya سره تړلي دي.",
+    "visitWebsite": "ویب پاڼه وګورئ",
+    "empty": "هیڅ پوهنتون ونه موندل شو.",
+    "search_placeholder": "پوهنتون ولټوئ...",
+    "no_results": "هیڅ پایله ونه موندل شوه"
+  },
+
+  "ContactPage": {
+    "title": "اړیکه",
+    "description": "خپله پوښتنه یا پیغام Bursiya ته واستوئ.",
+    "form": {
+      "name": "نوم",
+      "email": "ایمیل",
+      "subject": "موضوع",
+      "message": "پیغام",
+      "submit": "پیغام واستوئ",
+      "sending": "لېږل کېږي...",
+      "success": "ستاسو پیغام په بریالیتوب سره واستول شو.",
+      "error": "ستونزه رامنځته شوه. مهرباني وکړئ بیا هڅه وکړئ."
+    }
+  },
+
+  "EventsPage": {
+    "title": "پیښې",
+    "description": "د Bursiya ژوندیو پیښو او معلوماتي غونډو کې ګډون وکړئ.",
+    "live": "ژوندی",
+    "featured": "ځانګړی",
+    "viewDetails": "جزئیات وګورئ",
+    "empty": "اوس مهال هېڅ پیښه نشته.",
+    "search_placeholder": "پیښې ولټوئ..."
+  },
+
+  "EventDetailsPage": {
+    "live": "ژوندی",
+    "featured": "ځانګړی",
+    "startsAt": "پیل",
+    "endsAt": "پای",
+    "location": "ځای",
+    "joinEvent": "پیښې ته ننوځئ",
+    "backToEvents": "بېرته پیښو ته"
+  },
+
+  "Common": {
+    "loading": "بار کېږي...",
+    "error": "ستونزه رامنځته شوه",
+    "retry": "بیا هڅه وکړئ",
+    "no_data": "هیڅ معلومات نشته",
+    "search": "لټون",
+    "view_all": "ټول وګورئ",
+    "back": "بېرته"
+  },
+  "AdminSidebar": {
+  "dashboard": "ډشبورډ",
+  "scholarships": "بورسی",
+  "providers": "برابرونکي",
+  "universities": "پوهنتونونه",
+  "events": "پیښې",
+  "organizations": "سازمانونه",
+  "taxonomy": "ډلبندي",
+  "translations": "ژباړې",
+  "users": "کاروونکي",
+  "roles": "رولونه",
+  "searchSeo": "لټون او SEO",
+  "auditLogs": "د سیستم راپورونه",
+  "settings": "تنظیمات",
+  "logout": "وتل",
+  "groups": {
+    "overview": "عمومي کتنه",
+    "scholarships": "بورسی",
+    "users": "کاروونکي",
+    "system": "سیستم",
+    "contactSubmissions": "اړیکې"
+  },
+  "ResourcesPage": {
+  "title": "سرچینې",
+  "description": "د Bursiya ګټور لارښودونه، اسناد او مقالې وګورئ.",
+  "searchPlaceholder": "سرچینې ولټوئ...",
+  "searchButton": "لټون",
+  "category": "کټګوري",
+  "results": "پایلې",
+  "empty": "هیڅ سرچینه ونه موندل شوه.",
+  "featured": "ځانګړی",
+  "viewDetails": "جزئیات وګورئ",
+  "visitLink": "لینک پرانیزئ",
+  "downloadFile": "فایل ښکته کړئ",
+  "backToResources": "سرچینو ته بېرته"
+},
+"AdminSidebar": {
+  "resources": "سرچینې"
+},
+"ContactPage": {
+  "title": "اړیکه",
+  "description": "خپله پوښتنه یا د زده کوونکي معلومات Bursiya ته واستوئ.",
+  "form": {
+    "full_name": "بشپړ نوم",
+    "email": "ایمیل",
+    "phone": "د تلیفون شمېره",
+    "whatsapp": "واټساپ",
+    "country": "هېواد",
+    "city": "ښار",
+    "study_level": "د زده کړې کچه",
+    "select_study_level": "د زده کړې کچه وټاکئ",
+    "school_name": "د ښوونځي / ادارې نوم",
+    "school_name_placeholder": "د ښوونځي یا ادارې نوم ولیکئ",
+    "field_of_study": "د زده کړې رشته",
+    "purpose": "موخه",
+    "select_purpose": "موخه وټاکئ",
+    "message": "پیغام",
+    "submit": "فورم ولېږئ",
+    "sending": "لېږل کېږي...",
+    "success": "ستاسو فورم په بریالیتوب سره ولېږل شو. مهرباني وکړئ خپل ایمیل وګورئ.",
+    "error": "ستونزه رامنځته شوه. مهرباني وکړئ بیا هڅه وکړئ."
+  },
+  "levels": {
+    "school_student": "د ښوونځي زده کوونکی",
+    "grade_7": "اووم ټولګی",
+    "grade_8": "اتم ټولګی",
+    "grade_9": "نهم ټولګی",
+    "grade_10": "لسم ټولګی",
+    "grade_11": "یوولسم ټولګی",
+    "grade_12": "دوولسم ټولګی",
+    "high_school_graduate": "د لېسې فارغ",
+    "diploma": "ډیپلوم",
+    "bachelor": "لیسانس",
+    "master": "ماستر",
+    "phd": "دوکتورا",
+    "other": "نور"
+  },
+  "purposes": {
+    "general_inquiry": "عمومي پوښتنه",
+    "scholarship_guidance": "د بورس لارښوونه",
+    "application_support": "د غوښتنلیک مرسته",
+    "school_support": "د ښوونځي مرسته",
+    "university_admission": "د پوهنتون داخله",
+    "partnership": "همکاري",
+    "other": "نور"
+  }
+}
+}
+}
